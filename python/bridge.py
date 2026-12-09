@@ -45,7 +45,7 @@ class SensorSimulatorBridge:
             assert self._process.stdin is not None
             assert self._process.stdout is not None
 
-            raw_request = (json.dumps(payload) + "\n").encode("utf-8")
+            raw_request = (json.dumps(payload, separators=(",", ":")) + "\n").encode("utf-8")
             self._process.stdin.write(raw_request)
             await self._process.stdin.drain()
 
