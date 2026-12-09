@@ -1,0 +1,1 @@
+# mcp-virtual-sensor-bridge
